@@ -2,7 +2,9 @@ import React from 'react'
 import "./app.scss"
 const App = () => {
   return (
-    <main></main>
+    <main>
+     
+    </main>
   )
 }
 
