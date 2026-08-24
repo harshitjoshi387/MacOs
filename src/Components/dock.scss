@@ -4,4 +4,42 @@
     bottom: 1rem;
     left: 50%;
     transform: translate(-50%);
+    background-color: rgba(0, 0, 0, 0.334);
+    padding-inline: 1rem;
+    padding-block:0.75rem;
+    border-radius: 0.75rem;
+    backdrop-filter: blur(5px);
+
+
+    .icon{
+        padding: 0.65rem;
+        border-radius: 0.25rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        aspect-ratio: 1/1;
+        width: 3.75rem;
+        transition:all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .github{
+        background-color: black;
+    }
+
+    .note{
+        background-color: linear-gradient;
+    }
+    .pdf{
+        background-color:linear-gradient;
+    }
+
+
+    .icon:hover{
+        transform:scale(1.25) translate(-20%)
+    }
+
+    .icon:hover +.icon,
+    .icon:has(+.icon:hover){
+        transform: scale(1.1) translate(-10%);
+    }
 }
